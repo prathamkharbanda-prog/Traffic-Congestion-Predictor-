@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+.controls {
+    margin-bottom: 20px;
+}
+
+#trafficStatus {
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+#map {
+    height: 400px;
+    width: 90%;
+    margin: auto;
+    border-radius: 10px;
+}
+
+
+canvas {
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+
+.low {
+    background: green;
+    color: white;
+}
+
+.medium {
+    background: orange;
+    color: white;
+}
+
+.high {
+    background: red;
+    color: white;
+}
